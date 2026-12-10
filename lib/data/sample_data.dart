@@ -2,12 +2,42 @@ import '../models/marketplace_item.dart';
 import '../models/chat_message.dart';
 
 const sampleItems = <MarketplaceItem>[
-  MarketplaceItem(name: 'P.E. Uniform', category: 'Uniforms', price: 350, condition: 'Used - Good', seller: 'Kyle', description: 'Complete P.E. uniform, still in good condition.', detail: 'Size: Medium'),
-  MarketplaceItem(name: 'Programming Book', category: 'Books', price: 150, condition: 'Used - Good', seller: 'Andrea', description: 'A useful reference book for programming students.', detail: 'Edition: 2nd Edition'),
-  MarketplaceItem(name: 'Scientific Calculator', category: 'Calculators', price: 450, condition: 'Used - Like New', seller: 'Mark', description: 'Working scientific calculator.', detail: 'All buttons functional'),
-  MarketplaceItem(name: 'College Uniform', category: 'Uniforms', price: 280, condition: 'Used - Good', seller: 'Jessa', description: 'Clean college uniform.', detail: 'Size: Small'),
-  MarketplaceItem(name: 'Database Systems Book', category: 'Books', price: 200, condition: 'Used - Good', seller: 'Paolo', description: 'No missing pages. Minor marks on cover.', detail: 'Subject: Database Systems'),
-  MarketplaceItem(name: 'Basic Calculator', category: 'Calculators', price: 120, condition: 'Used - Good', seller: 'Mia', description: 'Basic calculator for school activities.', detail: 'Color: Black'),
+  MarketplaceItem(
+    name: 'P.E. Uniform', category: 'Uniforms', price: 350,
+    condition: 'Used - Good', seller: 'Kyle', detail: 'Size: Medium',
+    description: 'Complete P.E. uniform, still in good condition.',
+    imageAsset: 'assets/images/pe_uniform.png',
+  ),
+  MarketplaceItem(
+    name: 'General Physics', category: 'Books', price: 150,
+    condition: 'Used - Good', seller: 'Andrea', detail: 'Paperback',
+    description: 'General Physics textbook for students.',
+    imageAsset: 'assets/images/physics_book.png',
+  ),
+  MarketplaceItem(
+    name: 'Scientific Calculator', category: 'Calculators', price: 700,
+    condition: 'Used - Good', seller: 'Mark', detail: 'Scientific calculator',
+    description: 'Working scientific calculator. All buttons are functional.',
+    imageAsset: 'assets/images/calculator.png',
+  ),
+  MarketplaceItem(
+    name: 'College Uniform', category: 'Uniforms', price: 280,
+    condition: 'Used - Good', seller: 'Jessa', detail: 'Size: Small',
+    description: 'Clean college uniform for sale.',
+    imageAsset: 'assets/images/pe_uniform.png',
+  ),
+  MarketplaceItem(
+    name: 'Database Systems Book', category: 'Books', price: 200,
+    condition: 'Used - Good', seller: 'Paolo', detail: 'Database Systems',
+    description: 'No missing pages. Minor marks on the cover.',
+    imageAsset: 'assets/images/physics_book.png',
+  ),
+  MarketplaceItem(
+    name: 'Basic Calculator', category: 'Calculators', price: 120,
+    condition: 'Used - Good', seller: 'Mia', detail: 'Black',
+    description: 'Basic calculator for everyday school activities.',
+    imageAsset: 'assets/images/calculator.png',
+  ),
 ];
 
 const sampleMessages = <ChatMessage>[
